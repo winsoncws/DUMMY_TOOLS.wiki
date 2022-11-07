@@ -10,11 +10,11 @@
 
 3 [[ Click to next page | Subpage ]]
 
-4 [[ Click to next page | Subpage.md ]]
+4 [[ Click to next page .md | Subpage.md ]]
 
-5 [ work in Atom ](Subpage)
+5 [ work in Atom ]( Subpage )
 
-6
+6 [ work in Atom .md ]( Subpage.md )
 
 7
 
