@@ -31,7 +31,21 @@
 Company history
 
 Technical Department is mainly categorised into 2 essential group:
-- Machine Learning group, and Product Development group (previously known as Software Engineering group)
+- Machine Learning <a name="ML">(ML)</a> group, and Product Development <a name="PD">(PD)</a> group (previously known as Software Engineering group)
 
-Singapore's Director for 
-Sharing by Chai WeiTah
+Singapore's Director of PD ( in chronological order )
+- Benjamin Hon (director)
+- Hiu Meng Xiong (deputy)
+- Chai Wei Tah (director)
+
+Cyber Security Engineer (Product Penetration Testing)
+- Ng Chiang Lin
+- Truong Thanh Thai
+
+
+
+
+
+
+
+
