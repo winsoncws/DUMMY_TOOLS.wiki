@@ -70,6 +70,10 @@ Cardiac-Ultrasound | Beijing
 
 This is the ML team involves in R&D related brain diseases, using MRI as imaging modality.
 
+There are several MRI series (sometimes it is called MRI sequences from internet ). It can be understood as different configuration of the MRI imaging protocol which produce different MRI images. 
+
+Following <a href="https://radiopaedia.org/articles/mri-sequences-overview">radiopedia_link</a> and <a href="https://mriquestions.com/image-contrast-trte.html">mriquestions_link</a> provide brief explanation of how MRI works, and different types of MRI sequences.
+
 
 
 
