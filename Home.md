@@ -10,7 +10,7 @@
 
 3 [[ Click to next page | Subpage ]]
 
-4
+4 [[ Click to next page | Subpage.md ]]
 
 5
 
