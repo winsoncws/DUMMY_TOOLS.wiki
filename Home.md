@@ -15,32 +15,23 @@
 
 6 [ work in Atom .md ]( Subpage.md )
 
-7
 
-8
-
-9
-
-1
-
-2
-
-3
-
-4
-
-5
 
 # Another Header
 
-6
-
-7
-
-8
-
-9
-
-1
 
 7 go to <a href="#head">link</a>
+
+
+
+
+
+----
+
+Company history
+
+Technical Department is mainly categorised into 2 essential group:
+- Machine Learning group, and Product Development group (previously known as Software Engineering group)
+
+Singapore's Director for 
+Sharing by Chai WeiTah
