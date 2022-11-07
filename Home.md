@@ -8,7 +8,7 @@
 
 2
 
-3 [[Subpage]]
+3 [[ Click to next page | Subpage ]]
 
 4
 
