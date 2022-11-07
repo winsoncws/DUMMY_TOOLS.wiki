@@ -28,19 +28,48 @@
 
 ----
 
-Company history
+### Company history
 
 Technical Department is mainly categorised into 2 essential group:
-- Machine Learning <a name="ML">(ML)</a> group, and Product Development <a name="PD">(PD)</a> group (previously known as Software Engineering group)
+- Machine Learning `(ML)` group, and Product Development `(PD)` group (previously known as Software Engineering group)
 
 Singapore's Director of PD ( in chronological order )
 - Benjamin Hon (director)
 - Hiu Meng Xiong (deputy)
 - Chai Wei Tah (director)
 
-Cyber Security Engineer (Product Penetration Testing)
-- Ng Chiang Lin
+Cyber Security ( Product Testing )
+- Ng Chiang Lin (lead)
 - Truong Thanh Thai
+
+their role includes understanding product use-case, creating threat model, performing penetration test, identifying security threat,  reporting penetration results, then fixing security threat.
+
+Click <a href="threat">here</a> for more information about threat modelling.
+
+
+
+
+----
+
+There are several ML teams working in different projects, such as:
+
+ group name   | main team members 
+------------- | -----------------
+Brain-MRI     | Singapore
+Brain-CT      | Beijing
+Vessel-CTP    | Singapore
+Vessel-CTA    | Beijing
+Chest-CT      | Beijing
+Breast-MR     | Beijing
+Cardiac-MR    | Beijing
+Cardiac-Ultrasound | Beijing
+
+
+
+### MRI-Brain / Head-MR
+
+This is the ML team involves in R&D related brain diseases, using MRI as imaging modality.
+
 
 
 
