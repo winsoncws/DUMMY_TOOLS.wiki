@@ -12,7 +12,7 @@
 
 4 [[ Click to next page | Subpage.md ]]
 
-5
+5 [ work in Atom ](Subpage)
 
 6
 
