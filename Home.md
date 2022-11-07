@@ -74,7 +74,14 @@ There are several MRI series (sometimes it is called MRI sequences from internet
 
 Following <a href="https://radiopaedia.org/articles/mri-sequences-overview">radiopedia_link</a> and <a href="https://mriquestions.com/image-contrast-trte.html">mriquestions_link</a> provide brief explanation of how MRI works, and different types of MRI sequences.
 
+the common MRI series we use in our training dataset is mostly
 
+ MRI series name | radiology interpretation | remarks
+---------------- | ------------------------ | -------
+ T1              | use to examine patient's overall brain anatomy | not annotation, does not have in training labels
+ T2              | use to detect anomaly ( lesion, stroke, etc )  | ground truth ( segmented and with type of disease )
+ T1+TC (T1 contrast) | use to enhance lesion which is not highly intense in T1 | ground truth ( segmented and with type of disease )
+ DWI             | use to measure `water diffusion` in the lesion to further different the types of cancer, or to detect `ischemic stroke` | not labelled. but labeled for stroke project
 
 
 
