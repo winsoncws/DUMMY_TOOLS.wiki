@@ -57,7 +57,7 @@ Click <a href="threat">here</a> for more information about threat modelling.
 
 There are several ML teams working in different projects, such as:
 
- group name   | main team members 
+ group name   | main team members
 ------------- | -----------------
 Brain-MRI     | Singapore
 Brain-CT      | Beijing
@@ -74,7 +74,7 @@ Cardiac-Ultrasound | Beijing
 
 This is the ML team involves in R&D related brain diseases, using MRI as imaging modality.
 
-There are several MRI series (sometimes it is called MRI sequences from internet ). It can be understood as different configuration of the MRI imaging protocol which produce different MRI images. 
+There are several MRI series (sometimes it is called MRI sequences from internet ). It can be understood as different configuration of the MRI imaging protocol which produce different MRI images.
 
 Following <a href="https://radiopaedia.org/articles/mri-sequences-overview">radiopedia_link</a> and <a href="https://mriquestions.com/image-contrast-trte.html">mriquestions_link</a> provide brief explanation of how MRI works, and different types of MRI sequences.
 
@@ -88,8 +88,8 @@ the common MRI series we use in our training dataset is mostly
  DWI             | use to measure `water diffusion` in the lesion to further different the types of cancer, or to detect `ischemic stroke` | not labelled. but labeled for stroke project
 
 
-All our medical imaging data are stored inside server room in Beijing Tiantan Hospital. 
-Our company have 2 main GPU-training server, named `Davinci` and `Mozi` (`墨子`). 
+All our medical imaging data are stored inside server room in Beijing Tiantan Hospital.
+Our company have 2 main GPU-training server, named `Davinci` and `Mozi` (`墨子`).
 You have to apply user account to remotely access those servers.
 Click <a href="here">here</a> for steps to access Tiantan Hospital's GPU-server from Singapore office.
 
@@ -103,10 +103,14 @@ For `brain acute infarction` project, Tiantan hospital has a large collection of
 The dateset does not belong to our company, so, you will need approval from the hospital to access the data via their Remote Desktop.
 The physician who was working with us on CNSR3 model training and publication is Dr Duan Yunyun (段云云). Our colleague who use CNSR3 to train infarction segmentation model is Ravi_Manekiran. Colleagues who worked with Dr Duan on her manuscript is ZhangQiang (张强) and Ravi_Manekiran.
 
+After logged-in into RemoteDesktop (Alicloud or Tiantan VPN Desktop)
+The IP address for possible servers:
 
+Name    | IP             | Note
+----    | --             | ----
+Davinci | 10.100.201.11  | for model training (linux terminal)
+Mozi    | 172.30.128.32  | for model training (job scheduler)
+128     | 10.100.201.128 | (TRT) for integration development
+112     | 10.100.201.112 | QA-Server (biomind : biomind@123)
 
-
-
-
-
-
+![image info](./src/brain.jpg)
