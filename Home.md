@@ -2,8 +2,7 @@
 
 ![image info](../src/brain.jpg)
 
-
-![imagess](brain1)
+<img src=brain1>
 
 here is the [brain][brain1]
 
