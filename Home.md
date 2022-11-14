@@ -1,11 +1,8 @@
 # Welcome to the Biomind wiki!
 
-
 <a name="head">#Section</a>
 
-$\sum_{n=1}^{10} n^2$
-
-$\int x^2 dx$
+$\sum_{n=1}^{10} n^2$ ____ $\int x^2 dx$
 
 1 <a name="s1"></a>
 
@@ -113,4 +110,4 @@ Mozi    | 172.30.128.32  | for model training (job scheduler)
 128     | 10.100.201.128 | (TRT) for integration development
 112     | 10.100.201.112 | QA-Server (biomind : biomind@123)
 
-![image info](./src/brain.jpg)
+![image info](../src/brain.jpg)
