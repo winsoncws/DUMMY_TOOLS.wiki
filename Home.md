@@ -84,6 +84,15 @@ the common MRI series we use in our training dataset is mostly
  DWI             | use to measure `water diffusion` in the lesion to further different the types of cancer, or to detect `ischemic stroke` | not labelled. but labeled for stroke project
 
 
+All our medical imaging data are stored inside server room in Beijing Tiantan Hospital. 
+Our company have 2 main GPU-training server, named `Davinci` and `Mozi` (`墨子`). 
+You have to apply user account to remotely access those servers.
+Click <a href="here">here</a> for steps to access Tiantan Hospital's GPU-server from Singapore office.
+
+
+Our Brain-MRI imaging data is mostly stored under `/data/brainmri/clean_data***` and '/data/SVD/'
+For `brain acute infarction` project, 
+
 
 
 
