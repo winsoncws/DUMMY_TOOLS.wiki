@@ -3,14 +3,16 @@
 ![image info](../src/brain.jpg)
 
 
+![imagess](brain1)
+
 here is the [brain][brain1]
 
 [brain1]: ../src/brain.jpg
 
-[hobbit-hole][1]
+[[1][v1]]
 
 
-[1]: <https://en.wikipedia.org/wiki/Hobbit#Lifestyle> "Hobbit lifestyles"
+[v1]: <https://stackoverflow.com/questions/41604263/how-do-i-display-local-image-in-markdown> "STACKING"
 
  
 <a name="head">#Section</a>
