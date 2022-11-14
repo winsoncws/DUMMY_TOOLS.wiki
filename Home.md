@@ -3,6 +3,10 @@
 
 <a name="head">#Section</a>
 
+$\sum_{n=1}^{10} n^2$
+
+$\int x^2 dx$
+
 1 <a name="s1"></a>
 
 2
@@ -90,9 +94,23 @@ You have to apply user account to remotely access those servers.
 Click <a href="here">here</a> for steps to access Tiantan Hospital's GPU-server from Singapore office.
 
 
-Our Brain-MRI imaging data is mostly stored under `/data/brainmri/clean_data***` and '/data/SVD/'
-For `brain acute infarction` project, 
+Our Brain-MRI imaging data is mostly stored under `/data/brainmri/clean_data***` (mainly for brain lesion)and `/data/SVD/` (small vessel disease e.g. Infarction, Lacune, Microbleed)
 
+For `brain acute infarction` project, Tiantan hospital has a large collection of imaging data (<a name="cnsr3" href="https://svn.bmj.com/content/4/3/158">CNSR-3</a>) in their own repository.
+
+
+
+dfsd
+
+
+sdfdsf
+
+sdfdsf
+
+sdfdsf
+
+
+[CNSR](cnsr3)
 
 
 
