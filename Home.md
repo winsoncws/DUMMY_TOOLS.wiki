@@ -97,9 +97,13 @@ Click <a href="here">here</a> for steps to access Tiantan Hospital's GPU-server 
 Our Brain-MRI imaging data is mostly stored under `/data/brainmri/clean_data***` (mainly for brain lesion)and `/data/SVD/` (small vessel disease e.g. Infarction, Lacune, Microbleed)
 
 For `brain acute infarction` project, Tiantan hospital has a large collection of imaging data (<a name="cnsr3" href="https://svn.bmj.com/content/4/3/158">CNSR-3</a>) in their own repository.
+
 <a href="#cnsr3">cnsr</a>
+
 The dateset does not belong to our company, so, you will need approval from the hospital to access the data via their Remote Desktop.
-The physician who was working with us on CNSR3 model training and publication is Dr Duan Yunyun (段云云).
+The physician who was working with us on CNSR3 model training and publication is Dr Duan Yunyun (段云云). Our colleague who use CNSR3 to train infarction segmentation model is Ravi_Manekiran. Colleagues who worked with Dr Duan on her manuscript is ZhangQiang (张强) and Ravi_Manekiran.
+
+
 
 
 
