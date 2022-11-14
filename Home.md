@@ -1,5 +1,18 @@
 # Welcome to the Biomind wiki!
 
+![image info](../src/brain.jpg)
+
+
+here is the [brain][brain1]
+
+[brain1]: ../src/brain.jpg
+
+[hobbit-hole][1]
+
+
+[1]: <https://en.wikipedia.org/wiki/Hobbit#Lifestyle> "Hobbit lifestyles"
+
+ 
 <a name="head">#Section</a>
 
 $\sum_{n=1}^{10} n^2$ ____ $\int x^2 dx$
