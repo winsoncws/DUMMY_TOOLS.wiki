@@ -125,3 +125,7 @@ Mozi    | 172.30.128.32  | for model training (job scheduler)
 112     | 10.100.201.112 | QA-Server (biomind : biomind@123)
 
 ![image info](../src/brain.jpg)
+
+
+
+
